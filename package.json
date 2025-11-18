@@ -1,5 +1,5 @@
 {
-  "name": "@simonb97/server-win-cli",
+  "name": "@iflow-mcp/win-cli-mcp-server",
   "version": "0.2.1",
   "description": "MCP server for Windows CLI interactions",
   "type": "module",
